@@ -1,0 +1,15 @@
+/Users/heejinpark/github/python_algo/CSharp_sample/bin/Debug/net8.0/CSharp_sample
+/Users/heejinpark/github/python_algo/CSharp_sample/bin/Debug/net8.0/CSharp_sample.deps.json
+/Users/heejinpark/github/python_algo/CSharp_sample/bin/Debug/net8.0/CSharp_sample.runtimeconfig.json
+/Users/heejinpark/github/python_algo/CSharp_sample/bin/Debug/net8.0/CSharp_sample.dll
+/Users/heejinpark/github/python_algo/CSharp_sample/bin/Debug/net8.0/CSharp_sample.pdb
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.GeneratedMSBuildEditorConfig.editorconfig
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.AssemblyInfoInputs.cache
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.AssemblyInfo.cs
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.csproj.CoreCompileInputs.cache
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.sourcelink.json
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.dll
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/refint/CSharp_sample.dll
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.pdb
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/CSharp_sample.genruntimeconfig.cache
+/Users/heejinpark/github/python_algo/CSharp_sample/obj/Debug/net8.0/ref/CSharp_sample.dll

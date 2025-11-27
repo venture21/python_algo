@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "nmZXrfGlrYk=",
+  "success": true,
+  "projectFilePath": "/Users/heejinpark/github/python_algo/CSharp_sample/CSharp_sample.csproj",
+  "expectedPackageFiles": [
+    "/Users/heejinpark/.nuget/packages/microsoft.netcore.app.ref/8.0.22/microsoft.netcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/heejinpark/.nuget/packages/microsoft.aspnetcore.app.ref/8.0.22/microsoft.aspnetcore.app.ref.8.0.22.nupkg.sha512",
+    "/Users/heejinpark/.nuget/packages/microsoft.netcore.app.host.osx-arm64/8.0.22/microsoft.netcore.app.host.osx-arm64.8.0.22.nupkg.sha512"
+  ],
+  "logs": []
+}
